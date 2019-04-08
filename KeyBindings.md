@@ -1,8 +1,8 @@
 The key bindings are mostly like vi and here is a list of key bindings unique to ijk.
 
 ### Any Page
-C-w: Switch to Navigator page
-C-z: Quit ijk
+* C-w: Switch to Navigator page
+* C-z: Quit ijk
 
 ### Navigator Page
 * Enter: Open the page
