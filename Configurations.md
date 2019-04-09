@@ -11,4 +11,4 @@ indent = 2 // 0: Tab
 
 ### Use your own snippets
 
-VSCode-style snippet is supported. Make `＄{HOME}/.ijk/snippets/` under your home directory and put ${lang}.json there. (e.g. ruby.json)
+VSCode-style snippet is supported. Make `＄{HOME}/.ijk/snippets/` under your home directory and put `${lang}.json` there. (e.g. ruby.json)
